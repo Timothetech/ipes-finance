@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="IPES Finance - Planification financière premium et gestion d'investissement.">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <title>IPES Finance - Planification financière et gestion d'investissement</title>
+
+    <link rel="icon" href="img/core-img/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/custom-override.css">
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div class="preloader d-flex align-items-center justify-content-center">
+        <div class="lds-ellipsis"><div></div><div></div><div></div><div></div></div>
+    </div>
+
+    <!-- ===== NAVBAR (single dark bar, logo left, nav center, CTA right) ===== -->
+    <header class="ve-header" id="ve-sticky">
+        <div class="container-fluid ve-nav-wrap">
+            <!-- Logo -->
+            <div class="ve-logo">
+                <a href="index.html">
+                    <span class="ve-logo-icon">I</span>
+                    <span class="ve-logo-text">IPES<strong>Finance</strong></span>
+                </a>
+            </div>
+
+            <!-- Nav Links -->
+            <nav class="ve-nav">
+                <ul>
+                    <li><a href="index.html" class="active">Accueil</a></li>
+                    <li class="has-drop">
+                        <a href="about.html">À propos <i class="fa fa-angle-down"></i></a>
+                        <ul class="ve-dropdown">
+                            <li><a href="about.html">À propos</a></li>
+                            <li><a href="services.html">Nos services</a></li>
+                            <li><a href="elements.html">Éléments UI</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="services.html">Services</a></li>
+                    <li class="has-drop">
+                        <a href="#">Solutions <i class="fa fa-angle-down"></i></a>
+                        <ul class="ve-dropdown">
+                            <li><a href="#">Gestion de patrimoine</a></li>
+                            <li><a href="#">Plans de retraite</a></li>
+                            <li><a href="#">Conseil fiscal</a></li>
+                            <li><a href="#">Analyse des risques</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="post.html">Actualités</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- CTA -->
+            <div class="ve-nav-cta">
+                <a href="contact.html" class="ve-cta-btn">Commencer <i class="fa fa-arrow-right"></i></a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button class="ve-toggler" id="ve-toggle">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="ve-mobile-menu" id="ve-mobile-menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="#">Solutions</a></li>
+                <li><a href="post.html">Actualités</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- ===== HERO: Split layout — left text, right image panel ===== -->
+    <section class="ve-hero">
+        <div class="hero-slideshow owl-carousel">
+            <div class="ve-hero-slide">
+                <div class="ve-hero-left">
+                    <span class="ve-hero-badge" data-animation="fadeInUp">Depuis 2012 • Plus de 50 000 clients</span>
+                    <h1 data-animation="fadeInUp" data-delay="0.15s">Faites grandir votre <span class="ve-highlight">patrimoine</span><br>avec confiance</h1>
+                    <p data-animation="fadeInUp" data-delay="0.25s">IPES Finance conçoit des stratégies d'investissement intelligentes, pilotées par les données et un accompagnement financier personnalisé pour vous aider à atteindre chaque étape de votre parcours.</p>
+                    <div class="ve-hero-btns" data-animation="fadeInUp" data-delay="0.35s">
+                        <a href="services.html" class="ve-btn-primary">Découvrir nos services</a>
+                        <a href="about.html" class="ve-btn-ghost">En savoir plus</a>
+                    </div>
+                    <div class="ve-hero-stats" data-animation="fadeInUp" data-delay="0.45s">
+                        <div class="ve-stat">
+                            <strong>4,2 Mds€+</strong>
+                            <span>Actifs gérés</span>
+                        </div>
+                        <div class="ve-stat-divider"></div>
+                        <div class="ve-stat">
+                            <strong>97%</strong>
+                            <span>Satisfaction client</span>
+                        </div>
+                        <div class="ve-stat-divider"></div>
+                        <div class="ve-stat">
+                            <strong>12+</strong>
+                            <span>Années d'expérience</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ve-hero-right">
+                    <div class="ve-hero-img-main bg-img" style="background-image:url(img/bg-img/1.jpg);"></div>
+                    <div class="ve-hero-img-accent bg-img" style="background-image:url(img/bg-img/3.jpg);"></div>
+                    <div class="ve-float-card" data-animation="zoomIn" data-delay="0.2s">
+                        <i class="fa fa-line-chart"></i>
+                        <div>
+                            <strong>+18,4%</strong>
+                            <span>Retours annuels</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ve-hero-slide">
+                <div class="ve-hero-left">
+                    <span class="ve-hero-badge" data-animation="fadeInUp">Conseil stratégique • Vision claire</span>
+                    <h1 data-animation="fadeInUp" data-delay="0.15s">Construisez un avenir <span class="ve-highlight">plus serein</span><br>et plus rentable</h1>
+                    <p data-animation="fadeInUp" data-delay="0.25s">Nous élaborons des plans financiers sur mesure pour les familles, entrepreneurs et professionnels qui souhaitent prendre des décisions intelligentes aujourd’hui.</p>
+                    <div class="ve-hero-btns" data-animation="fadeInUp" data-delay="0.35s">
+                        <a href="contact.html" class="ve-btn-primary">Planifier un rendez-vous</a>
+                        <a href="services.html" class="ve-btn-ghost">Voir nos offres</a>
+                    </div>
+                    <div class="ve-hero-stats" data-animation="fadeInUp" data-delay="0.45s">
+                        <div class="ve-stat">
+                            <strong>24/7</strong>
+                            <span>Support expert</span>
+                        </div>
+                        <div class="ve-stat-divider"></div>
+                        <div class="ve-stat">
+                            <strong>€ 800K</strong>
+                            <span>Épargne moyenne</span>
+                        </div>
+                        <div class="ve-stat-divider"></div>
+                        <div class="ve-stat">
+                            <strong>92%</strong>
+                            <span>Objectifs atteints</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ve-hero-right">
+                    <div class="ve-hero-img-main bg-img" style="background-image:url(img/bg-img/2.jpg);"></div>
+                    <div class="ve-hero-img-accent bg-img" style="background-image:url(img/bg-img/4.jpg);"></div>
+                    <div class="ve-float-card" data-animation="zoomIn" data-delay="0.2s">
+                        <i class="fa fa-shield"></i>
+                        <div>
+                            <strong>100%</strong>
+                            <span>Plan personnalisé</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ve-hero-slide">
+                <div class="ve-hero-left">
+                    <span class="ve-hero-badge" data-animation="fadeInUp">Investir intelligemment • Gérer avec élégance</span>
+                    <h1 data-animation="fadeInUp" data-delay="0.15s">Votre prochain <span class="ve-highlight">grand pas</span><br>commence ici</h1>
+                    <p data-animation="fadeInUp" data-delay="0.25s">IPES Finance vous accompagne dans la création d'un patrimoine solide, la protection de vos actifs et l'optimisation de vos décisions financières au quotidien.</p>
+                    <div class="ve-hero-btns" data-animation="fadeInUp" data-delay="0.35s">
+                        <a href="about.html" class="ve-btn-primary">Découvrir notre mission</a>
+                        <a href="contact.html" class="ve-btn-ghost">Nous contacter</a>
+                    </div>
+                    <div class="ve-hero-stats" data-animation="fadeInUp" data-delay="0.45s">
+                        <div class="ve-stat">
+                            <strong>3x</strong>
+                            <span>plus de confiance</span>
+                        </div>
+                        <div class="ve-stat-divider"></div>
+                        <div class="ve-stat">
+                            <strong>35%</strong>
+                            <span>Épargne optimisée</span>
+                        </div>
+                        <div class="ve-stat-divider"></div>
+                        <div class="ve-stat">
+                            <strong>2012</strong>
+                            <span>Depuis notre fondation</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ve-hero-right">
+                    <div class="ve-hero-img-main bg-img" style="background-image:url(img/bg-img/7.jpg);"></div>
+                    <div class="ve-hero-img-accent bg-img" style="background-image:url(img/bg-img/8.jpg);"></div>
+                    <div class="ve-float-card" data-animation="zoomIn" data-delay="0.2s">
+                        <i class="fa fa-briefcase"></i>
+                        <div>
+                            <strong>+25%</strong>
+                            <span>Croissance ciblée</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MARQUEE TRUST BAR ===== -->
+    <div class="ve-trust-bar">
+        <div class="ve-trust-inner">
+            <span><i class="fa fa-shield"></i> Sécurité bancaire</span>
+            <span><i class="fa fa-check-circle"></i> Enregistré au niveau réglementaire</span>
+            <span><i class="fa fa-users"></i> 50 000+ clients dans le monde</span>
+            <span><i class="fa fa-lock"></i> Chiffrement 256 bits</span>
+            <span><i class="fa fa-trophy"></i> Conseil primé</span>
+            <span><i class="fa fa-globe"></i> Plus de 30 pays servis</span>
+            <span><i class="fa fa-shield"></i> Sécurité bancaire</span>
+            <span><i class="fa fa-check-circle"></i> Enregistré au niveau réglementaire</span>
+            <span><i class="fa fa-users"></i> 50 000+ clients dans le monde</span>
+            <span><i class="fa fa-lock"></i> Chiffrement 256 bits</span>
+        </div>
+    </div>
+
+    <!-- ===== SERVICES GRID (new card layout) ===== -->
+    <section class="ve-section ve-services-section">
+        <div class="container">
+            <div class="ve-section-header text-center">
+                <span class="ve-section-tag">Ce que nous proposons</span>
+                <h2>Des solutions financières <span>complètes</span></h2>
+                <p>De la constitution de patrimoine à la sécurité de la retraite, nous couvrons chaque étape de votre avenir financier.</p>
+            </div>
+            <div class="ve-services-grid">
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="100ms">
+                    <div class="ve-service-icon"><i class="icon-profits"></i></div>
+                    <h4>Planification d'investissement</h4>
+                    <p>Des portefeuilles sur mesure adaptés à vos objectifs, votre profil de risque et votre horizon d'investissement.</p>
+                    <a href="services.html" class="ve-card-link">En savoir plus <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="200ms">
+                    <div class="ve-service-icon"><i class="icon-money-1"></i></div>
+                    <h4>Gestion de patrimoine</h4>
+                    <p>Des stratégies globales pour préserver, développer et transmettre votre patrimoine à travers les générations.</p>
+                    <a href="services.html" class="ve-card-link">En savoir plus <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="300ms">
+                    <div class="ve-service-icon"><i class="icon-coin"></i></div>
+                    <h4>Plans de retraite</h4>
+                    <p>Préparez votre retraite grâce à des plans structurés et des solutions d'épargne à long terme.</p>
+                    <a href="services.html" class="ve-card-link">En savoir plus <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="400ms">
+                    <div class="ve-service-icon"><i class="icon-smartphone-1"></i></div>
+                    <h4>Conseil fiscal</h4>
+                    <p>Des stratégies fiscales efficaces pour maximiser vos rendements et rester conforme.</p>
+                    <a href="services.html" class="ve-card-link">En savoir plus <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="500ms">
+                    <div class="ve-service-icon"><i class="icon-diamond"></i></div>
+                    <h4>Gestion des risques</h4>
+                    <p>Identifiez, analysez et réduisez les risques financiers avec un suivi expert.</p>
+                    <a href="services.html" class="ve-card-link">En savoir plus <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+                <div class="ve-service-card wow fadeInUp" data-wow-delay="600ms">
+                    <div class="ve-service-icon"><i class="icon-piggy-bank"></i></div>
+                    <h4>Objectifs d'épargne</h4>
+                    <p>Définissez, suivez et atteignez vos objectifs grâce à des outils d'épargne simples et efficaces.</p>
+                    <a href="services.html" class="ve-card-link">En savoir plus <i class="fa fa-long-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY US (two-column: image left, content right) ===== -->
+    <section class="ve-section ve-whyus-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Image Side -->
+                <div class="col-12 col-lg-5">
+                    <div class="ve-whyus-img-wrap wow fadeInLeft" data-wow-delay="100ms">
+                        <div class="ve-whyus-img-main bg-img" style="background-image:url(img/bg-img/5.jpg);"></div>
+                        <div class="ve-whyus-badge">
+                            <strong>12+</strong>
+                            <span>Années d'excellence financière</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Content Side -->
+                <div class="col-12 col-lg-7 wow fadeInRight" data-wow-delay="200ms">
+                    <div class="ve-whyus-content">
+                        <span class="ve-section-tag">Pourquoi IPES Finance</span>
+                        <h2>Une manière plus intelligente de <span>gérer votre argent</span></h2>
+                        <p>Nous combinons expertise financière et technologie de pointe pour délivrer des résultats fiables, en plaçant toujours vos intérêts au centre de nos décisions.</p>
+                        <div class="ve-checklist">
+                            <div class="ve-check-item">
+                                <i class="fa fa-check-circle"></i>
+                                <div><strong>Stratégie personnalisée</strong><p>Chaque plan est conçu selon votre situation financière unique.</p></div>
+                            </div>
+                            <div class="ve-check-item">
+                                <i class="fa fa-check-circle"></i>
+                                <div><strong>Tarification transparente</strong><p>Aucune surprise. Des prix clairs et des services explicites.</p></div>
+                            </div>
+                            <div class="ve-check-item">
+                                <i class="fa fa-check-circle"></i>
+                                <div><strong>Support expert 24/7</strong><p>Nos conseillers sont à votre écoute quand vous en avez besoin.</p></div>
+                            </div>
+                        </div>
+                        <a href="about.html" class="ve-btn-primary mt-30">Découvrir notre histoire</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COUNTERS ===== -->
+    <section class="ve-counter-section">
+        <div class="container">
+            <div class="ve-counter-grid">
+                <div class="ve-counter-item wow fadeInUp" data-wow-delay="100ms">
+                    <i class="fa fa-users"></i>
+                    <strong class="counter" data-count="50000">0</strong><span>+</span>
+                    <p>Clients satisfaits</p>
+                </div>
+                <div class="ve-counter-item wow fadeInUp" data-wow-delay="200ms">
+                    <i class="fa fa-briefcase"></i>
+                    <strong class="counter" data-count="4200">0</strong><span>M€</span>
+                    <p>Actifs gérés</p>
+                </div>
+                <div class="ve-counter-item wow fadeInUp" data-wow-delay="300ms">
+                    <i class="fa fa-globe"></i>
+                    <strong class="counter" data-count="30">0</strong><span>+</span>
+                    <p>Pays desservis</p>
+                </div>
+                <div class="ve-counter-item wow fadeInUp" data-wow-delay="400ms">
+                    <i class="fa fa-trophy"></i>
+                    <strong class="counter" data-count="18">0</strong><span></span>
+                    <p>Récompenses</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="ve-section ve-testimonials-section">
+        <div class="container">
+            <div class="ve-section-header text-center">
+                <span class="ve-section-tag">Témoignages</span>
+                <h2>Ce que disent nos <span>clients</span></h2>
+            </div>
+            <div class="ve-testi-grid">
+                <div class="ve-testi-card wow fadeInUp" data-wow-delay="100ms">
+                    <div class="ve-testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"IPES Finance a totalement changé ma manière de gérer mes finances. Mon portefeuille a progressé de 22 % en 18 mois. Un service exceptionnel !"</p>
+                    <div class="ve-testi-author">
+                        <div class="ve-testi-avatar bg-img" style="background-image:url(img/bg-img/32.jpg);"></div>
+                        <div><strong>Alex Morgan</strong><span>Entrepreneur</span></div>
+                    </div>
+                </div>
+                <div class="ve-testi-card wow fadeInUp" data-wow-delay="250ms">
+                    <div class="ve-testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"L'équipe de planification retraite d'IPES Finance m'a apporté une vraie tranquillité d'esprit. Professionnelle, réactive et orientée résultats."</p>
+                    <div class="ve-testi-author">
+                        <div class="ve-testi-avatar bg-img" style="background-image:url(img/bg-img/33.jpg);"></div>
+                        <div><strong>Sarah Patel</strong><span>Directrice marketing</span></div>
+                    </div>
+                </div>
+                <div class="ve-testi-card wow fadeInUp" data-wow-delay="400ms">
+                    <div class="ve-testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                    <p>"Nous avons changé de cabinet et nous n'avons jamais regretté ce choix. Leur conseil fiscal nous a permis d'économiser des milliers d'euros."</p>
+                    <div class="ve-testi-author">
+                        <div class="ve-testi-avatar bg-img" style="background-image:url(img/bg-img/14.jpg);"></div>
+                        <div><strong>James Liu</strong><span>Chef d'entreprise</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA BANNER ===== -->
+    <section class="ve-cta-banner bg-img" style="background-image:url(img/bg-img/6.jpg);">
+        <div class="ve-cta-overlay"></div>
+        <div class="container ve-cta-content">
+            <div class="row align-items-center">
+                <div class="col-12 col-lg-8">
+                    <h2>Prêt à prendre le contrôle de votre <span>avenir financier ?</span></h2>
+                    <p>Planifiez une consultation gratuite de 30 minutes avec l'un de nos conseillers financiers certifiés.</p>
+                </div>
+                <div class="col-12 col-lg-4 text-lg-right">
+                    <a href="contact.html" class="ve-btn-white">Réserver une consultation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LATEST INSIGHTS ===== -->
+    <section class="ve-section ve-insights-section">
+        <div class="container">
+            <div class="ve-section-header text-center">
+                <span class="ve-section-tag">Blog &amp; actualités</span>
+                <h2>Dernières analyses <span>financières</span></h2>
+                <p>Restez informé grâce à des analyses de marché, des conseils pratiques et des perspectives d'experts.</p>
+            </div>
+            <div class="row">
+                <div class="col-12 col-md-4 wow fadeInUp" data-wow-delay="100ms">
+                    <div class="ve-insight-card">
+                        <div class="ve-insight-img bg-img" style="background-image:url(img/bg-img/10.jpg);"></div>
+                        <div class="ve-insight-body">
+                            <span class="ve-insight-cat">Investissement</span>
+                            <h5><a href="single-post.html">5 stratégies d'investissement efficaces pour 2025</a></h5>
+                            <p>Découvrez les meilleures méthodes utilisées par les investisseurs expérimentés pour faire croître leur patrimoine.</p>
+                            <div class="ve-insight-meta">
+                                <span><i class="fa fa-calendar"></i> 26 avril</span>
+                                <a href="single-post.html">Lire la suite <i class="fa fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 wow fadeInUp" data-wow-delay="250ms">
+                    <div class="ve-insight-card">
+                        <div class="ve-insight-img bg-img" style="background-image:url(img/bg-img/11.jpg);"></div>
+                        <div class="ve-insight-body">
+                            <span class="ve-insight-cat">Crédit</span>
+                            <h5><a href="single-post.html">Comprendre votre score de crédit en 2025</a></h5>
+                            <p>Apprenez les facteurs clés qui influencent votre score et comment l'améliorer rapidement.</p>
+                            <div class="ve-insight-meta">
+                                <span><i class="fa fa-calendar"></i> 20 avril</span>
+                                <a href="single-post.html">Lire la suite <i class="fa fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 wow fadeInUp" data-wow-delay="400ms">
+                    <div class="ve-insight-card">
+                        <div class="ve-insight-img bg-img" style="background-image:url(img/bg-img/12.jpg);"></div>
+                        <div class="ve-insight-body">
+                            <span class="ve-insight-cat">Épargne</span>
+                            <h5><a href="single-post.html">Construire son patrimoine dans la trentaine</a></h5>
+                            <p>Les habitudes financières et les bons investissements qui vous permettent de sécuriser votre avenir.</p>
+                            <div class="ve-insight-meta">
+                                <span><i class="fa fa-calendar"></i> 14 avril</span>
+                                <a href="single-post.html">Lire la suite <i class="fa fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="ve-newsletter-section">
+        <div class="container">
+            <div class="ve-newsletter-wrap">
+                <div class="ve-nl-left">
+                    <i class="fa fa-envelope-o"></i>
+                    <div>
+                        <h3>Restez informé des marchés</h3>
+                        <p>Des conseils, analyses et offres exclusives directement dans votre boîte mail.</p>
+                    </div>
+                </div>
+                <div class="ve-nl-right">
+                    <form class="ve-nl-form" action="#" method="post">
+                        <input type="email" placeholder="Entrez votre adresse e-mail" required>
+                        <button type="submit">S'abonner</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER (dark, 4-column) ===== -->
+    <footer class="ve-footer">
+        <div class="container">
+            <div class="row">
+                <!-- Col 1: Brand -->
+                <div class="col-12 col-sm-6 col-lg-4 mb-50">
+                    <div class="ve-footer-brand">
+                        <a href="index.html" class="ve-footer-logo">
+                            <span class="ve-logo-icon">I</span>
+                            <span class="ve-logo-text">IPES<strong>Finance</strong></span>
+                        </a>
+                        <p>Nous aidons les particuliers et les entreprises à construire une stratégie financière intelligente depuis 2012.</p>
+                        <div class="ve-social">
+                            <a href="#"><i class="fa fa-facebook"></i></a>
+                            <a href="#"><i class="fa fa-twitter"></i></a>
+                            <a href="#"><i class="fa fa-linkedin"></i></a>
+                            <a href="#"><i class="fa fa-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Col 2: Quick Links -->
+                <div class="col-12 col-sm-6 col-lg-2 mb-50">
+                    <h5 class="ve-footer-title">Liens rapides</h5>
+                    <ul class="ve-footer-links">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="post.html">Actualités</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- Col 3: Services -->
+                <div class="col-12 col-sm-6 col-lg-3 mb-50">
+                    <h5 class="ve-footer-title">Nos services</h5>
+                    <ul class="ve-footer-links">
+                        <li><a href="#">Planification d'investissement</a></li>
+                        <li><a href="#">Gestion de patrimoine</a></li>
+                        <li><a href="#">Plans de retraite</a></li>
+                        <li><a href="#">Conseil fiscal</a></li>
+                        <li><a href="#">Gestion des risques</a></li>
+                    </ul>
+                </div>
+                <!-- Col 4: Contact -->
+                <div class="col-12 col-sm-6 col-lg-3 mb-50">
+                    <h5 class="ve-footer-title">Contactez-nous</h5>
+                    <ul class="ve-footer-contact">
+                        <li><i class="fa fa-map-marker"></i> 42 Harbor View, San Francisco, CA</li>
+                        <li><i class="fa fa-phone"></i> +1 800 555 0199</li>
+                        <li><i class="fa fa-envelope"></i> bonjour@ipesfinance.com</li>
+                        <li><i class="fa fa-clock-o"></i> Lun–Ven, 9h – 18h</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Bottom Bar -->
+        <div class="ve-footer-bottom">
+            <div class="container">
+                <div class="ve-footer-bottom-inner">
+                    <p>Copyright &copy; <script>document.write(new Date().getFullYear());</script> IPES Finance. Tous droits réservés </p>
+                    <ul>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/jquery/jquery-2.2.4.min.js"></script>
+    <script src="js/bootstrap/popper.min.js"></script>
+    <script src="js/bootstrap/bootstrap.min.js"></script>
+    <script src="js/plugins/plugins.js"></script>
+    <script src="js/active.js"></script>
+    <script src="js/vaultedge.js"></script>
+</body>
+</html>
